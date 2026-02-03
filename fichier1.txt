@@ -1,3 +1,4 @@
 Bonjour Git !
 Deuxième ligne fichier1
 Troisième ligne fichier1
+"Ligne spéciale pour la nouvelle fonction" 
