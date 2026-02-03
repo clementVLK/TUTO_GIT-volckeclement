@@ -1,1 +1,3 @@
 Ceci est le fichier 2
+Deuxième ligne fichier2
+Troisième ligne fichier2

@@ -1,1 +1,3 @@
 Bonjour Git !
+Deuxième ligne fichier1
+Troisième ligne fichier1
